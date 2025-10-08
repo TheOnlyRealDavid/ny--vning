@@ -1,0 +1,14 @@
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\bin\Debug\net9.0\ny övning.exe
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\bin\Debug\net9.0\ny övning.deps.json
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\bin\Debug\net9.0\ny övning.runtimeconfig.json
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\bin\Debug\net9.0\ny övning.dll
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\bin\Debug\net9.0\ny övning.pdb
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\obj\Debug\net9.0\ny övning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\obj\Debug\net9.0\ny övning.AssemblyInfoInputs.cache
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\obj\Debug\net9.0\ny övning.AssemblyInfo.cs
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\obj\Debug\net9.0\ny övning.csproj.CoreCompileInputs.cache
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\obj\Debug\net9.0\ny övning.dll
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\obj\Debug\net9.0\refint\ny övning.dll
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\obj\Debug\net9.0\ny övning.pdb
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\obj\Debug\net9.0\ny övning.genruntimeconfig.cache
+C:\Users\david.bodeang\Documents\Programering 1\ny övning\ny övning\obj\Debug\net9.0\ref\ny övning.dll
